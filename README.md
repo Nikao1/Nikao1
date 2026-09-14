@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou Nikolas Araújo!
+# 👋 Olá!
 
 **Desenvolvedor de Sistemas | Power Platform | Dados & Automação**
 
