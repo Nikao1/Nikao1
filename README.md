@@ -1,66 +1,63 @@
-# 👋 Olá!
+<p align="center">
+  <img src="./assets/banner.svg" alt="Nikolas — Nikao1" width="100%">
+</p>
 
-**Desenvolvedor de Sistemas | Power Platform | Dados & Automação**
+<p align="right"><sub><b>Português</b> · <a href="./README.en.md">English</a></sub></p>
 
-Atuo no desenvolvimento de soluções digitais, automação de processos e aplicações corporativas, conectando **tecnologia, dados e necessidades do negócio**.
+Estudante de **Análise e Desenvolvimento de Sistemas** na **Unifran** e **Digital IT Intern na SLB**, onde construo ferramentas internas e dashboards no ecossistema **Microsoft 365**.
 
-Atualmente, trabalho com o ecossistema Microsoft, desenvolvendo aplicações e soluções utilizando **Power Apps, Power Automate, Power BI, SharePoint e Copilot Studio**.
+Comecei no Python e no JavaScript, mas gosto mesmo é de descer um nível: entender o que acontece entre a tela, o computador e a rede. Quase tudo que está aqui nasceu de uma pergunta do tipo *"e se eu fizesse isso do zero?"*.
 
-### 🚀 Experiência
+**Agora:** construindo o **[Colaê](https://github.com/Nikao1/stream-project)**, um app open source de compartilhamento de tela P2P com voz e chat, feito em C++.
 
-* 💻 **10+ aplicações corporativas** desenvolvidas em Power Platform
-* 🔧 **15+ soluções** com manutenção evolutiva
-* ⚙️ Automação de processos com **Power Automate**
-* 📊 Desenvolvimento de **dashboards e KPIs em Power BI**
-* 🤖 Participação em soluções de **IA generativa e assistentes virtuais**
-* 🔗 Integração de soluções utilizando **SharePoint e ecossistema Microsoft**
-* 🤝 Desenvolvimento de soluções em parceria com diferentes áreas do negócio
-* 🌎 Soluções utilizadas no contexto da **SLB Brasil**, impactando o dia a dia de milhares de colaboradores
+<br>
 
-### 🛠️ Tecnologias
+### Ferramentas
 
-**Desenvolvimento** <br> <img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python"> <img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" alt="JavaScript"> <img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++"> <img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5"> <img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3">
+| | |
+|---|---|
+| **Linguagens** | C++ / Python / JavaScript / Power Fx / DAX |
+| **Sistemas & mídia** | Win32 / Direct3D 11 / Windows Graphics Capture / WASAPI / FFmpeg / H.264 / Opus |
+| **Redes** | UDP / Winsock / STUN / hole punching / sinalização P2P |
+| **Power Platform** | Power Apps / Power Automate / Power BI / SharePoint / Microsoft Forms |
+| **Embarcados** | ESP32 / Arduino IDE / TFT_eSPI |
+| **Build & ferramentas** | CMake / VS Code / Render |
+| **Versionamento** | Git / GitHub |
 
-**Dados & Backend** <br> <img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"> <img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js"> <img height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" alt="Prisma">
+<br>
 
-**Microsoft Power Platform**
+### Projetos em destaque
 
-`Power Apps` · `Power Automate` · `Power BI` · `SharePoint` · `Copilot Studio`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Nikao1/Colae"><b>Colaê</b></a> · streaming de tela P2P<br>
+      <sub>Compartilhamento de tela, voz e chat sem servidor central: captura via GPU, encode H.264 por hardware (NVIDIA, AMD ou Intel), áudio Opus, sync A/V, salas com até 10 pessoas e canal criptografado. 60 fps estáveis.</sub><br><br>
+      <code>C++</code> <code>Direct3D 11</code> <code>WASAPI</code> <code>UDP</code> <code>STUN</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="#"><b>Estação meteorológica ESP32</b></a><br>
+      <sub>Placa ESP32 com display TFT de 1,14" que busca o clima via Wi-Fi na API Open-Meteo e mostra na telinha. O plano é virar um chaveiro.</sub><br><br>
+      <code>C++</code> <code>ESP32</code> <code>Arduino</code> <code>TFT_eSPI</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Apps internos em Power Apps</b><br>
+      <sub>Cadastro de clientes com e-mails automáticos, controle de estoque e retiradas, ranking de times e um gerador de relatórios em PDF a partir de HTML.</sub><br><br>
+      <code>Power Apps</code> <code>Power Automate</code> <code>SharePoint</code>
+    </td>
+    <td width="50%" valign="top">
+      <b>Dashboards em Power BI</b><br>
+      <sub>Painel de segurança alimentado por Forms → Power Apps → SharePoint, e um painel de tarefas e projetos do time a partir de duas fontes Excel.</sub><br><br>
+      <code>Power BI</code> <code>DAX</code> <code>Forms</code> <code>Excel</code>
+    </td>
+  </tr>
+</table>
 
-**Outros**
+<br>
 
-`SQL` · `Git` · `REST APIs` · `JWT` · `Docker` · `Azure`
+### Contato
 
-### 📌 Projetos em destaque
-
-🔹 **[LoL Match Analysis](https://github.com/Nikao1/lol-match-analysis)**
-Análise de partidas utilizando a Riot API, Python, Pandas e visualização de dados.
-
-🔹 **Finance Bot**
-Bot para registro e organização de despesas utilizando Python, Telegram, Gemini e Notion.
-
-🔹 **Vendas Next**
-Backend de uma aplicação de anúncios utilizando Node.js, PostgreSQL, Prisma e autenticação JWT.
-
-🔹 **Stream Project**
-Projeto experimental em C++ para compartilhamento de tela e áudio, explorando captura de vídeo no Windows, UDP, H.264 e aceleração por GPU.
-
-### 📚 Atualmente estudando
-
-* Python e análise de dados
-* SQL e modelagem de dados
-* Backend com Node.js
-* APIs e arquitetura de aplicações
-* C++ e desenvolvimento nativo para Windows
-* IA aplicada a soluções corporativas
-
-### 📫 Entre em contato
-
-<div>
-  <a href="https://www.linkedin.com/in/nikolas-araujo/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:nikolasadsms@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=FF7A45)](www.linkedin.com/in/nikolas-araujo)
+[![E-mail](https://img.shields.io/badge/E--mail-0d1117?style=flat-square&logo=gmail&logoColor=FF7A45)](mailto:nikolastechdev@gmail.com)
