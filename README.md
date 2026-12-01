@@ -38,6 +38,7 @@ Comecei no Python e no JavaScript, mas gosto mesmo é de descer um nível: enten
     <td width="50%" valign="top">
       <a href="#"><b>Estação meteorológica ESP32</b></a><br>
       <sub>Placa ESP32 com display TFT de 1,14" que busca o clima via Wi-Fi na API Open-Meteo e mostra na telinha. O plano é virar um chaveiro.</sub><br><br>
+      <br>
       <code>C++</code> <code>ESP32</code> <code>Arduino</code> <code>TFT_eSPI</code>
     </td>
   </tr>
