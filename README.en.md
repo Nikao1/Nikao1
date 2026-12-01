@@ -38,6 +38,7 @@ I started with Python and JavaScript, but what I really enjoy is going one level
     <td width="50%" valign="top">
       <a href="#"><b>ESP32 weather station</b></a><br>
       <sub>An ESP32 board with a 1.14" TFT display that pulls the weather over Wi-Fi from the Open-Meteo API and shows it on screen. The goal is to turn it into a keychain.</sub><br><br>
+      <br>
       <code>C++</code> <code>ESP32</code> <code>Arduino</code> <code>TFT_eSPI</code>
     </td>
   </tr>
